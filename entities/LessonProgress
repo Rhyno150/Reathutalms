@@ -1,0 +1,31 @@
+{
+  "name": "LessonProgress",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID of the student"
+    },
+    "lesson_id": {
+      "type": "string",
+      "description": "ID of the lesson"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "ID of the course"
+    },
+    "completed": {
+      "type": "boolean",
+      "default": false
+    },
+    "quiz_score": {
+      "type": "number",
+      "description": "Score if lesson is a quiz (percentage)"
+    }
+  },
+  "required": [
+    "user_id",
+    "lesson_id",
+    "course_id"
+  ]
+}

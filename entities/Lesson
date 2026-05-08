@@ -1,0 +1,68 @@
+{
+  "name": "Lesson",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Lesson title"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "video",
+        "reading",
+        "quiz",
+        "pdf"
+      ],
+      "description": "Type of lesson content"
+    },
+    "content": {
+      "type": "string",
+      "description": "Lesson content - video URL, rich text, or PDF URL"
+    },
+    "duration_minutes": {
+      "type": "number",
+      "description": "Estimated duration in minutes"
+    },
+    "module_id": {
+      "type": "string",
+      "description": "ID of the parent module"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "ID of the parent course"
+    },
+    "order": {
+      "type": "number",
+      "description": "Display order within the module"
+    },
+    "quiz_questions": {
+      "type": "array",
+      "description": "Quiz questions if type is quiz",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": {
+            "type": "string"
+          },
+          "options": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "correct_index": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "title",
+    "type",
+    "module_id",
+    "course_id",
+    "order"
+  ]
+}

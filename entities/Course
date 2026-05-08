@@ -1,0 +1,23 @@
+{
+  "name": "Course",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Course title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Course description"
+    },
+    "short_description": {
+      "type": "string",
+      "description": "Brief one-liner for cards"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "web_development",
+        "mobile_development",
+        "data_science",
+        "machine_learning",

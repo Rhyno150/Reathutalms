@@ -1,0 +1,23 @@
+{
+  "name": "Enrollment",
+  "type": "object",
+  "properties": {
+    "user_id": {
+      "type": "string",
+      "description": "ID of the enrolled student"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "ID of the course"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "completed",
+        "dropped"
+      ],
+      "default": "active"
+    },
+    "progress_percent": {
+      "type": "number",

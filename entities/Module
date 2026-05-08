@@ -1,0 +1,27 @@
+{
+  "name": "Module",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Module title"
+    },
+    "description": {
+      "type": "string",
+      "description": "Module description"
+    },
+    "course_id": {
+      "type": "string",
+      "description": "ID of the parent course"
+    },
+    "order": {
+      "type": "number",
+      "description": "Display order within the course"
+    }
+  },
+  "required": [
+    "title",
+    "course_id",
+    "order"
+  ]
+}
